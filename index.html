@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bio Stack Builder</title>
+
+  
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    
+    <div class="theme-toggle">
+      <button id="themeBtn">🌙 Dark Mode</button>
+    </div>
+
+    
+    <div class="profile-card">
+      <img
+        src="https://i.pravatar.cc/150"
+        alt="profile"
+        class="profile-img"
+      />
+
+      <h1>Creator Profile</h1>
+      <p>@creator_handle</p>
+    </div>
+
+    
+    <div class="form-section">
+      <input type="text" id="title" placeholder="Enter Title">
+      <input type="text" id="url" placeholder="Enter URL (https://...)">
+
+      <button id="addBtn">Add Link</button>
+
+      <p id="error"></p>
+    </div>
+
+    
+    <div class="preview-section">
+      <h2>Profile Preview</h2>
+
+      <div id="linkContainer"></div>
+    </div>
+
+  </div>
+
+  
+  <script src="./script.js"></script>
+</body>
+</html>
